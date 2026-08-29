@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="mark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4fb2ff"/>
+      <stop offset="1" stop-color="#8b8cff"/>
+    </linearGradient>
+  </defs>
+
+  <!-- black background -->
+  <rect width="64" height="64" rx="14" fill="#000000"/>
+
+  <!-- code bracket < -->
+  <path d="M15 21 L6 32 L15 43" fill="none" stroke="url(#mark)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- code bracket > -->
+  <path d="M49 21 L58 32 L49 43" fill="none" stroke="url(#mark)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- mountain peak / letter A silhouette -->
+  <path d="M23 45 L32 17 L41 45" fill="none" stroke="url(#mark)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- crossbar, cut in half (only right side of the A's bar) -->
+  <line x1="32" y1="35" x2="38.5" y2="35" stroke="url(#mark)" stroke-width="5" stroke-linecap="round"/>
+</svg>
